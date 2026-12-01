@@ -1,1 +1,21 @@
-  <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 4 - Like Button</title>
+  </head>
+  <body>
+    <button id="likeButton">❤️ Like</button>
+    <span id="likeCount">0</span>
+    <script>
+      let likes = 0;
+      const button = document.getElementById("likeButton");
+      const count = document.getElementById("likeCount");
+      button.addEventListener("click", function () {
+        likes++;
+        count.textContent = likes;
+      });
+    </script>
+  </body>
+</html>
