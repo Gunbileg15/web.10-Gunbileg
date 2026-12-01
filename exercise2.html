@@ -1,1 +1,66 @@
-   <!-- Write your code here -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 2 - Toggle Menu</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding-top: 100px;
+        background-color: #f0f0f0;
+      }
+      button {
+        padding: 12px 25px;
+        background-color: #222;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      button:hover {
+        background-color: #444;
+      }
+      #menu {
+        margin: 20px auto;
+        padding: 20px;
+        width: 200px;
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+      }
+      .hidden {
+        display: none;
+      }
+      #menu p {
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Menu Toggle</h1>
+    <button id="toggleButton">Show Menu</button>
+    <div id="menu" class="hidden">
+      <p>Home</p>
+      <p>About</p>
+      <p>Services</p>
+      <p>Contact</p>
+    </div>
+    <script>
+      const button = document.getElementById("toggleButton");
+      const menu = document.getElementById("menu");
+      button.addEventListener("click", function () {
+        menu.classList.toggle("hidden");
+
+        if (menu.classList.contains("hidden")) {
+          button.textContent = "Show Menu";
+        } else {
+          button.textContent = "Hide Menu";
+        }
+      });
+    </script>
+  </body>
+</html>
